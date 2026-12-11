@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NAGS Quantum Wallet</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="badge">PQC</span>
+        <h1>NAGS Wallet</h1>
+      </div>
+      <span id="wasm-status" class="status-pill">Loading WASM...</span>
+    </header>
+
+    <section class="card">
+      <label class="label">RPC Endpoint &amp; Chain ID</label>
+      <div class="row">
+        <input id="rpc-url" type="text" value="http://127.0.0.1:8545" placeholder="http://127.0.0.1:8545" />
+        <input id="chain-id" type="number" value="141719" style="width: 82px;" />
+      </div>
+    </section>
+
+    <section id="no-wallet" class="card hidden">
+      <p class="muted">No ML-DSA-44 wallet loaded yet.</p>
+      <div class="row">
+        <button id="btn-create" class="btn primary">Create ML-DSA-44 Wallet</button>
+      </div>
+      <div class="divider">or import private key hex</div>
+      <textarea id="import-sk" rows="2" placeholder="Paste ML-DSA-44 privateKeyHex..."></textarea>
+      <button id="btn-import" class="btn secondary">Import Private Key</button>
+    </section>
+
+    <section id="has-wallet" class="card hidden">
+      <div class="row space-between">
+        <span class="label">Account (ML-DSA-44)</span>
+        <button id="btn-copy" class="link-btn">Copy</button>
+      </div>
+      <div id="wallet-address" class="mono addr">0x...</div>
+      <div class="balance-row">
+        <span id="wallet-balance" class="balance">0.0000 NAGS</span>
+        <button id="btn-refresh" class="btn small">Refresh</button>
+      </div>
+      <div class="row" style="margin-top: 8px;">
+        <button id="btn-export" class="btn small secondary">Export Key JSON</button>
+        <button id="btn-reset" class="btn small danger">Clear</button>
+      </div>
+    </section>
+
+    <section id="send-card" class="card hidden">
+      <label class="label">Send PQCTx (Type 0x05)</label>
+      <input id="tx-to" type="text" placeholder="Recipient 0x..." />
+      <div class="row" style="margin-top: 6px;">
+        <input id="tx-value" type="text" placeholder="Amount in NAGS (e.g. 1.5)" />
+        <input id="tx-gas" type="number" value="250000" style="width: 96px;" title="Gas Limit" />
+      </div>
+      <button id="btn-send" class="btn primary" style="margin-top: 8px;">Sign (ML-DSA-44) &amp; Send</button>
+    </section>
+
+    <pre id="log-output" class="log"></pre>
+  </div>
+
+  <script src="wasm_exec.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

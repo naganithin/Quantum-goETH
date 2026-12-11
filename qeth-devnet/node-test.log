@@ -1,0 +1,61 @@
+INFO [12-11|17:58:48.439] Maximum peer count                       ETH=0 total=0
+INFO [12-11|17:58:48.444] Set global gas cap                       cap=200,000,000
+INFO [12-11|17:58:48.444] Engine API maximum reorg depth           depth=32
+WARN [12-11|17:58:48.444] Setting network ID with command-line flag id=77777
+INFO [12-11|17:58:48.445] Initializing the KZG library             backend=gokzg
+INFO [12-11|17:58:48.445] Allocated trie memory caches             clean=614.00MiB dirty=1.00GiB
+INFO [12-11|17:58:48.446] Using pebble as the backing database
+INFO [12-11|17:58:48.446] Allocated cache and file handles         database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata cache=2.00GiB handles=8192 version=v2
+INFO [12-11|17:58:48.502] Opened ancient database                  database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\chain readonly=false
+INFO [12-11|17:58:48.502] Opened Era store                         datadir=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\chain\era
+INFO [12-11|17:58:48.503] State scheme set to already existing     scheme=path
+INFO [12-11|17:58:48.503] Initialising Ethereum protocol           network=77777 dbversion=<nil>
+WARN [12-11|17:58:48.503] Sanitizing invalid node buffer size      provided=1.00GiB updated=256.00MiB
+INFO [12-11|17:58:48.503] Load database journal from disk
+INFO [12-11|17:58:48.503] Failed to load journal, discard it       err="journal not found"
+INFO [12-11|17:58:48.511] Opened ancient database                  database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\state readonly=false
+INFO [12-11|17:58:48.512] Initialized path database                triecache=614.00MiB statecache=409.00MiB buffer=256.00MiB state-history="last 90000 blocks" journal-dir=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\triedb
+INFO [12-11|17:58:48.512] 
+INFO [12-11|17:58:48.512] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [12-11|17:58:48.512] Chain ID:  77777 (unknown)
+INFO [12-11|17:58:48.513] Consensus: unknown
+INFO [12-11|17:58:48.513] 
+INFO [12-11|17:58:48.513] Pre-Merge hard forks (block based):
+INFO [12-11|17:58:48.513]  - Homestead:                   #0       
+INFO [12-11|17:58:48.513]  - Tangerine Whistle (EIP 150): #0       
+INFO [12-11|17:58:48.513]  - Spurious Dragon/1 (EIP 155): #0       
+INFO [12-11|17:58:48.513]  - Spurious Dragon/2 (EIP 158): #0       
+INFO [12-11|17:58:48.513]  - Byzantium:                   #0       
+INFO [12-11|17:58:48.513]  - Constantinople:              #0       
+INFO [12-11|17:58:48.513]  - Petersburg:                  #0       
+INFO [12-11|17:58:48.513]  - Istanbul:                    #0       
+INFO [12-11|17:58:48.513]  - Berlin:                      #0       
+INFO [12-11|17:58:48.513]  - London:                      #0       
+INFO [12-11|17:58:48.513] 
+INFO [12-11|17:58:48.513] Merge configured:
+INFO [12-11|17:58:48.514]  - Total terminal difficulty:  0
+INFO [12-11|17:58:48.514] 
+INFO [12-11|17:58:48.514] Post-Merge hard forks (timestamp based):
+INFO [12-11|17:58:48.514]  - Shanghai:                    @0         
+INFO [12-11|17:58:48.514]  - Cancun:                      @0          blob: (target: 3, max: 6, fraction: 3338477)
+INFO [12-11|17:58:48.514]  - Prague:                      @0          blob: (target: 6, max: 9, fraction: 5007716)
+INFO [12-11|17:58:48.514] 
+INFO [12-11|17:58:48.514] All fork specifications can be found at https://ethereum.github.io/execution-specs/src/ethereum/forks/
+INFO [12-11|17:58:48.514] 
+INFO [12-11|17:58:48.514] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [12-11|17:58:48.514] 
+INFO [12-11|17:58:48.514] Loaded most recent local block           number=0 hash=11172a..df94c5 age=57y9mo1w
+INFO [12-11|17:58:48.515] Initialized transaction indexer          range="last 2350000 blocks"
+INFO [12-11|17:58:48.550] Enabled snap-sync                        head=0 hash=11172a..df94c5
+INFO [12-11|17:58:48.551] Selected snap sync state syncer          version=1
+INFO [12-11|17:58:48.551] Gasprice oracle is ignoring threshold set threshold=2
+INFO [12-11|17:58:48.551] Registered sync override service
+INFO [12-11|17:58:48.551] Starting peer-to-peer node               instance=Geth/v1.17.12-unstable-0498c4c3-20261211/windows-amd64/go1.27.4
+INFO [12-11|17:58:48.561] New local node record                    seq=1,796,992,128,556 id=f80eb6967aff0864 ip=127.0.0.1 udp=0 tcp=30303
+INFO [12-11|17:58:48.561] Started P2P networking                   self="enode://04a1ddc631f24ca2d6d8ac28ece62e3b77cbdf3650f569e34aebccca0c77be9fe7b6c1d9b1f8ed101c905656d85a5461caadc34c297946cd45e6582b3c9bbcb2@127.0.0.1:30303?discport=0"
+INFO [12-11|17:58:48.564] Generated JWT secret                     path=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\jwtsecret
+INFO [12-11|17:58:48.564] HTTP server started                      endpoint=127.0.0.1:18545 auth=false prefix= cors= vhosts=localhost
+INFO [12-11|17:58:48.571] WebSocket enabled                        url=ws://127.0.0.1:8551
+INFO [12-11|17:58:48.572] HTTP server started                      endpoint=127.0.0.1:8551  auth=true  prefix= cors=localhost vhosts=localhost
+INFO [12-11|17:58:48.573] Started log indexer
+INFO [12-11|17:58:53.674] Submitted transaction                    hash=0x2cafc01331cbc7da0bc2d192a6ad954cabd0ca57ba5169bb0bc70cd9fde97e6b from=0xEC7E037bc5a363265d15D76485987184D036f0d2 nonce=0 recipient=0x000000000000000000000000000000000000bEEF value=1000

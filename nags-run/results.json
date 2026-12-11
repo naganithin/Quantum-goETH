@@ -1,0 +1,214 @@
+{
+    "contractReads":  [
+                          {
+                              "Key":  "1",
+                              "RawHex":  "nagsx6e6f6465312d7071632d6d6c2d6473612d34342d766572696669656421000000",
+                              "DecodedText":  "node1-pqc-ml-dsa-44-verified!"
+                          },
+                          {
+                              "Key":  "2",
+                              "RawHex":  "nagsx6e6f6465322d7175616e74756d2d726573697374616e742d6e61677321000000",
+                              "DecodedText":  "node2-quantum-resistant-nags!"
+                          },
+                          {
+                              "Key":  "3",
+                              "RawHex":  "nagsx6e6f6465332d636861696e2d3134313731392d636f6e6669726d656421000000",
+                              "DecodedText":  "node3-chain-141719-confirmed!"
+                          }
+                      ],
+    "cluster":  [
+                    {
+                        "Node":  "Node 1",
+                        "RpcUrl":  "http://127.0.0.1:8545",
+                        "Address":  "nagsx0BC6703A07Aefcc4cB609a49aEC8C5C9824f27a2",
+                        "Height":  421,
+                        "Peers":  3,
+                        "RpcMs":  8,
+                        "BalanceWei":  "284999711608390438403"
+                    },
+                    {
+                        "Node":  "Node 2",
+                        "RpcUrl":  "http://127.0.0.1:8546",
+                        "Address":  "nagsxA4F69fF8A82C0A8f9CF7Ae1871d1dEb922D9E8F3",
+                        "Height":  421,
+                        "Peers":  3,
+                        "RpcMs":  1,
+                        "BalanceWei":  "311999803468998624283"
+                    },
+                    {
+                        "Node":  "Node 3",
+                        "RpcUrl":  "http://127.0.0.1:8547",
+                        "Address":  "nagsxF345dcCd638F45CD21721ABE21774cEBDe7EFf67",
+                        "Height":  421,
+                        "Peers":  3,
+                        "RpcMs":  1,
+                        "BalanceWei":  "300999803468998624283"
+                    },
+                    {
+                        "Node":  "Node 4",
+                        "RpcUrl":  "http://127.0.0.1:8548",
+                        "Address":  "nagsxAD2285Abddce4751656F88B09a338731A006F1E8",
+                        "Height":  421,
+                        "Peers":  3,
+                        "RpcMs":  1,
+                        "BalanceWei":  "301999717869998025090"
+                    }
+                ],
+    "transactions":  [
+                         {
+                             "Label":  "Tx 1 (Faucet -\u003e Node 1, 100 NAGS)",
+                             "From":  "nagsx19FF96659d0707dE2833c2227b8e020fA3F7A07c",
+                             "To":  "nagsx0BC6703A07Aefcc4cB609a49aEC8C5C9824f27a2",
+                             "TxHash":  "nagsxd265cb011a37ad2cd3157d0d7e6c1a5f93170df892afc3bd9a1d96ed6af38fb2",
+                             "Status":  "0x1",
+                             "Block":  407,
+                             "GasUsed":  45928,
+                             "LatencyMs":  911,
+                             "PubKeyBytes":  1312,
+                             "SigBytes":  2420,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8090/faucet"
+                         },
+                         {
+                             "Label":  "Tx 2 (Faucet -\u003e Node 2, 100 NAGS)",
+                             "From":  "nagsx19FF96659d0707dE2833c2227b8e020fA3F7A07c",
+                             "To":  "nagsxA4F69fF8A82C0A8f9CF7Ae1871d1dEb922D9E8F3",
+                             "TxHash":  "nagsx0012fc64d751517c56e6b54b8192b061413ac148e79913bd04da5528f1152156",
+                             "Status":  "0x1",
+                             "Block":  408,
+                             "GasUsed":  45928,
+                             "LatencyMs":  1065,
+                             "PubKeyBytes":  1312,
+                             "SigBytes":  2420,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8090/faucet"
+                         },
+                         {
+                             "Label":  "Tx 3 (Faucet -\u003e Node 3, 100 NAGS)",
+                             "From":  "nagsx19FF96659d0707dE2833c2227b8e020fA3F7A07c",
+                             "To":  "nagsxF345dcCd638F45CD21721ABE21774cEBDe7EFf67",
+                             "TxHash":  "nagsx5f7b7fc52c3de01643178f191755b8e5af003085ed240da3e88511fef6b7b5f6",
+                             "Status":  "0x1",
+                             "Block":  409,
+                             "GasUsed":  45928,
+                             "LatencyMs":  922,
+                             "PubKeyBytes":  1312,
+                             "SigBytes":  2420,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8090/faucet"
+                         },
+                         {
+                             "Label":  "Tx 4 (Faucet -\u003e Node 4, 100 NAGS)",
+                             "From":  "nagsx19FF96659d0707dE2833c2227b8e020fA3F7A07c",
+                             "To":  "nagsxAD2285Abddce4751656F88B09a338731A006F1E8",
+                             "TxHash":  "nagsxe802c68b1cc860cff5a4e1896b618a19ca6ee8274552e8990a93b5d2dbab4548",
+                             "Status":  "0x1",
+                             "Block":  410,
+                             "GasUsed":  45928,
+                             "LatencyMs":  1069,
+                             "PubKeyBytes":  1312,
+                             "SigBytes":  2420,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8090/faucet"
+                         },
+                         {
+                             "Label":  "Tx 5 (Node 1 -\u003e Node 2, 5 NAGS)",
+                             "From":  "nagsx0bc6703a07aefcc4cb609a49aec8c5c9824f27a2",
+                             "To":  "nagsxa4f69ff8a82c0a8f9cf7ae1871d1deb922d9e8f3",
+                             "TxHash":  "nagsxaf8bb08ce022f99b09180154ae300d5302ea571729bc3d3405b41c231a36e762",
+                             "Status":  "0x1",
+                             "Block":  413,
+                             "GasUsed":  45928,
+                             "LatencyMs":  955,
+                             "PubKeyBytes":  0,
+                             "SigBytes":  0,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8545"
+                         },
+                         {
+                             "Label":  "Tx 6 (Node 2 -\u003e Node 3, 3 NAGS)",
+                             "From":  "nagsxa4f69ff8a82c0a8f9cf7ae1871d1deb922d9e8f3",
+                             "To":  "nagsxf345dccd638f45cd21721abe21774cebde7eff67",
+                             "TxHash":  "nagsx129379db762bbb1c4329eb3d81b8bceab297cabbac29fc37f70726f1e3e538f0",
+                             "Status":  "0x1",
+                             "Block":  414,
+                             "GasUsed":  45928,
+                             "LatencyMs":  1410,
+                             "PubKeyBytes":  0,
+                             "SigBytes":  0,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8546"
+                         },
+                         {
+                             "Label":  "Tx 7 (Node 3 -\u003e Node 4, 2 NAGS)",
+                             "From":  "nagsxf345dccd638f45cd21721abe21774cebde7eff67",
+                             "To":  "nagsxad2285abddce4751656f88b09a338731a006f1e8",
+                             "TxHash":  "nagsxa539c17f124daf15c26eb9479824d8e51c997e44ee969d7daea38bfa10e1e5bb",
+                             "Status":  "0x1",
+                             "Block":  415,
+                             "GasUsed":  45928,
+                             "LatencyMs":  946,
+                             "PubKeyBytes":  0,
+                             "SigBytes":  0,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8547"
+                         },
+                         {
+                             "Label":  "Tx 8 (Node 4 -\u003e Deploy DataStore)",
+                             "From":  "nagsxad2285abddce4751656f88b09a338731a006f1e8",
+                             "To":  "ContractDeploy",
+                             "TxHash":  "nagsx7e442f619cbcabed9f8035d626053339eb6d653791a72a46b81ca9b7e36a85ff",
+                             "Status":  "0x1",
+                             "Block":  416,
+                             "GasUsed":  282130,
+                             "LatencyMs":  1075,
+                             "PubKeyBytes":  0,
+                             "SigBytes":  0,
+                             "ContractAddress":  "nagsxf9106247b7d83e08a978a73c22ce27ae909412e2",
+                             "RpcNode":  "http://127.0.0.1:8548"
+                         },
+                         {
+                             "Label":  "Tx 9 (Node 1 -\u003e DataStore.store k=1)",
+                             "From":  "nagsx0bc6703a07aefcc4cb609a49aec8c5c9824f27a2",
+                             "To":  "nagsxf9106247b7d83e08a978a73c22ce27ae909412e2",
+                             "TxHash":  "nagsxdd6787c82aae807c645da181c114b0754874ff7b0497bc978a6579b3fc577574",
+                             "Status":  "0x1",
+                             "Block":  417,
+                             "GasUsed":  150603,
+                             "LatencyMs":  574,
+                             "PubKeyBytes":  0,
+                             "SigBytes":  0,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8545"
+                         },
+                         {
+                             "Label":  "Tx 10 (Node 2 -\u003e DataStore.store k=2)",
+                             "From":  "nagsxa4f69ff8a82c0a8f9cf7ae1871d1deb922d9e8f3",
+                             "To":  "nagsxf9106247b7d83e08a978a73c22ce27ae909412e2",
+                             "TxHash":  "nagsxfb8be292df6417720d9587915ed6020ff93752c57f795923dce37e2b3fa65670",
+                             "Status":  "0x1",
+                             "Block":  418,
+                             "GasUsed":  150603,
+                             "LatencyMs":  1418,
+                             "PubKeyBytes":  0,
+                             "SigBytes":  0,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8546"
+                         },
+                         {
+                             "Label":  "Tx 11 (Node 3 -\u003e DataStore.store k=3)",
+                             "From":  "nagsxf345dccd638f45cd21721abe21774cebde7eff67",
+                             "To":  "nagsxf9106247b7d83e08a978a73c22ce27ae909412e2",
+                             "TxHash":  "nagsx38f3bab4c50eb9c16c9975db8c8af3966f38ed3fccbc3862d9e77fe24e30d540",
+                             "Status":  "0x1",
+                             "Block":  419,
+                             "GasUsed":  150603,
+                             "LatencyMs":  511,
+                             "PubKeyBytes":  0,
+                             "SigBytes":  0,
+                             "ContractAddress":  "",
+                             "RpcNode":  "http://127.0.0.1:8547"
+                         }
+                     ],
+    "contractAddress":  "nagsxf9106247b7d83e08a978a73c22ce27ae909412e2"
+}

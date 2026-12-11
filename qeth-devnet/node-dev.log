@@ -1,0 +1,125 @@
+INFO [12-11|18:12:56.133] Maximum peer count                       ETH=0 total=0
+INFO [12-11|18:12:56.146] Set global gas cap                       cap=200,000,000
+INFO [12-11|18:12:56.146] Engine API maximum reorg depth           depth=32
+INFO [12-11|18:12:56.266] Using developer account                  address=0x71562b71999873DB5b286dF957af199Ec94617F7
+INFO [12-11|18:12:56.273] Using pebble as the backing database
+INFO [12-11|18:12:56.273] Allocated cache and file handles         database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata cache=2.00GiB handles=8192 version=v2
+INFO [12-11|18:12:56.278] Opened ancient database                  database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\chain readonly=true
+INFO [12-11|18:12:56.278] Opened Era store                         datadir=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\chain\era
+WARN [12-11|18:12:56.278] Setting network ID with command-line flag id=77777
+INFO [12-11|18:12:56.280] Allocated trie memory caches             clean=614.00MiB dirty=1.00GiB
+INFO [12-11|18:12:56.280] Initializing the KZG library             backend=gokzg
+INFO [12-11|18:12:56.280] Using pebble as the backing database
+INFO [12-11|18:12:56.280] Allocated cache and file handles         database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata cache=2.00GiB handles=8192 version=v2
+INFO [12-11|18:12:56.357] Opened ancient database                  database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\chain readonly=false
+INFO [12-11|18:12:56.357] Opened Era store                         datadir=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\chain\era
+INFO [12-11|18:12:56.358] State scheme set to already existing     scheme=path
+INFO [12-11|18:12:56.358] Initialising Ethereum protocol           network=77777 dbversion=<nil>
+WARN [12-11|18:12:56.358] Sanitizing invalid node buffer size      provided=1.00GiB updated=256.00MiB
+INFO [12-11|18:12:56.358] Load database journal from disk
+INFO [12-11|18:12:56.358] Failed to load journal, discard it       err="journal not found"
+INFO [12-11|18:12:56.364] Opened ancient database                  database=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\chaindata\ancient\state readonly=false
+INFO [12-11|18:12:56.364] Initialized path database                triecache=614.00MiB statecache=409.00MiB buffer=256.00MiB state-history="last 90000 blocks" journal-dir=C:\Users\nagan\Downloads\QETH\qeth-devnet\data\geth\triedb
+INFO [12-11|18:12:56.365] 
+INFO [12-11|18:12:56.365] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [12-11|18:12:56.365] Chain ID:  77777 (unknown)
+INFO [12-11|18:12:56.365] Consensus: unknown
+INFO [12-11|18:12:56.365] 
+INFO [12-11|18:12:56.365] Pre-Merge hard forks (block based):
+INFO [12-11|18:12:56.367]  - Homestead:                   #0       
+INFO [12-11|18:12:56.367]  - Tangerine Whistle (EIP 150): #0       
+INFO [12-11|18:12:56.367]  - Spurious Dragon/1 (EIP 155): #0       
+INFO [12-11|18:12:56.367]  - Spurious Dragon/2 (EIP 158): #0       
+INFO [12-11|18:12:56.367]  - Byzantium:                   #0       
+INFO [12-11|18:12:56.367]  - Constantinople:              #0       
+INFO [12-11|18:12:56.367]  - Petersburg:                  #0       
+INFO [12-11|18:12:56.368]  - Istanbul:                    #0       
+INFO [12-11|18:12:56.368]  - Muir Glacier:                #0       
+INFO [12-11|18:12:56.368]  - Berlin:                      #0       
+INFO [12-11|18:12:56.369]  - London:                      #0       
+INFO [12-11|18:12:56.369]  - Arrow Glacier:               #0       
+INFO [12-11|18:12:56.369]  - Gray Glacier:                #0       
+INFO [12-11|18:12:56.369] 
+INFO [12-11|18:12:56.370] Merge configured:
+INFO [12-11|18:12:56.370]  - Total terminal difficulty:  0
+INFO [12-11|18:12:56.370] 
+INFO [12-11|18:12:56.371] Post-Merge hard forks (timestamp based):
+INFO [12-11|18:12:56.371]  - Shanghai:                    @0         
+INFO [12-11|18:12:56.371]  - Cancun:                      @0          blob: (target: 3, max: 6, fraction: 3338477)
+INFO [12-11|18:12:56.371]  - Prague:                      @0          blob: (target: 6, max: 9, fraction: 5007716)
+INFO [12-11|18:12:56.371]  - Osaka:                       @0         
+INFO [12-11|18:12:56.372]  - Amsterdam:                   @0         
+INFO [12-11|18:12:56.372]  - Bogota:                      @0         
+INFO [12-11|18:12:56.372] 
+INFO [12-11|18:12:56.372] All fork specifications can be found at https://ethereum.github.io/execution-specs/src/ethereum/forks/
+INFO [12-11|18:12:56.372] 
+INFO [12-11|18:12:56.372] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [12-11|18:12:56.372] 
+INFO [12-11|18:12:56.372] Loaded most recent local block           number=0 hash=b1a467..81d2d1 age=57y9mo1w
+INFO [12-11|18:12:56.372] Initialized transaction indexer          range="last 2350000 blocks"
+INFO [12-11|18:12:56.453] Enabled full-sync                        head=0 hash=b1a467..81d2d1
+INFO [12-11|18:12:56.459] Gasprice oracle is ignoring threshold set threshold=2
+INFO [12-11|18:12:56.459] Registered sync override service
+WARN [12-11|18:12:56.459] You are running Geth in --dev mode. Please note the following:
+WARN [12-11|18:12:56.459] 
+WARN [12-11|18:12:56.459]   1. This mode is only intended for fast, iterative development without assumptions on
+WARN [12-11|18:12:56.459]      security or persistence.
+WARN [12-11|18:12:56.459]   2. The database is created in memory unless specified otherwise. Therefore, shutting down
+WARN [12-11|18:12:56.460]      your computer or losing power will wipe your entire block data and chain state for
+WARN [12-11|18:12:56.460]      your dev environment.
+WARN [12-11|18:12:56.460]   3. A random, pre-allocated developer account will be available and unlocked as
+WARN [12-11|18:12:56.460]      eth.coinbase, which can be used for testing. The random dev account is temporary,
+WARN [12-11|18:12:56.460]      stored on a ramdisk, and will be lost if your machine is restarted.
+WARN [12-11|18:12:56.460]   4. Mining is enabled by default. However, the client will only seal blocks if transactions
+WARN [12-11|18:12:56.460]      are pending in the mempool. The miner's minimum accepted gas price is 1.
+WARN [12-11|18:12:56.460]   5. Networking is disabled; there is no listen-address, the maximum number of peers is set
+WARN [12-11|18:12:56.460]      to 0, and discovery is disabled.
+WARN [12-11|18:12:56.460] 
+INFO [12-11|18:12:56.460] Starting peer-to-peer node               instance=Geth/v1.17.12-unstable-0498c4c3-20261211/windows-amd64/go1.27.4
+WARN [12-11|18:12:56.461] P2P server will be useless, neither dialing nor listening
+INFO [12-11|18:12:56.468] New local node record                    seq=1,796,992,976,468 id=8197ff96ee84d720 ip=127.0.0.1 udp=0 tcp=0
+INFO [12-11|18:12:56.471] HTTP server started                      endpoint=127.0.0.1:18545 auth=false prefix= cors= vhosts=localhost
+INFO [12-11|18:12:56.471] Started P2P networking                   self=enode://06125e0c8f9fb102d866a41597fd7020d513d48963ef92c60eaaa8bad88679af5d2b1e89f4ce067b339ade5ad3dd9a373697f6c07b2fb5cd103497ceb334f3c1@127.0.0.1:0
+INFO [12-11|18:12:56.477] Started log indexer
+INFO [12-11|18:12:56.478] Starting work on payload                 id=0x04bf04cade1dafb7
+INFO [12-11|18:12:56.479] Updated payload                          id=0x04bf04cade1dafb7 number=1 hash=8f2a1a..637257 txs=0 withdrawals=0 gas=0 fees=0 root=4bf6e7..cd8341 elapsed=0s balhash=0x1fbadf55937672e4c4f377ad095d9a7996e421528c4ada20e937681f039f4dc9
+INFO [12-11|18:12:56.481] Stopping work on payload                 id=0x04bf04cade1dafb7 reason=delivery
+INFO [12-11|18:12:56.481] Imported new potential chain segment     number=1 hash=8f2a1a..637257 blocks=1 txs=0 mgas=0.000 elapsed="534.801µs" mgasps=0.000 triediffs=1.54KiB triedirty=0.00B
+INFO [12-11|18:12:56.482] Chain head was updated                   number=1 hash=8f2a1a..637257 root=4bf6e7..cd8341 elapsed=0s
+INFO [12-11|18:12:56.487] Indexed transactions                     blocks=2 txs=0 tail=0 elapsed=2.176ms
+INFO [12-11|18:12:57.487] Starting work on payload                 id=0x044890c76c6990db
+INFO [12-11|18:12:57.494] Updated payload                          id=0x044890c76c6990db number=2 hash=bb0cc6..c0b018 txs=0 withdrawals=0 gas=0 fees=0 root=7c5ebb..5266f9 elapsed=0s          balhash=0x51401c854ce1fc633789f40c0f72a45f2e78af0f330aa859de7159ce45c670ce
+INFO [12-11|18:12:57.494] Stopping work on payload                 id=0x044890c76c6990db reason=delivery
+INFO [12-11|18:12:57.494] Imported new potential chain segment     number=2 hash=bb0cc6..c0b018 blocks=1 txs=0 mgas=0.000 elapsed=1ns         mgasps=0.000 triediffs=3.55KiB triedirty=0.00B
+INFO [12-11|18:12:57.494] Chain head was updated                   number=2 hash=bb0cc6..c0b018 root=7c5ebb..5266f9 elapsed=0s
+INFO [12-11|18:12:58.494] Starting work on payload                 id=0x0455a033224247fd
+INFO [12-11|18:12:58.504] Updated payload                          id=0x0455a033224247fd number=3 hash=06ae9c..d31576 txs=0 withdrawals=0 gas=0 fees=0 root=857236..781c80 elapsed="511.1µs"   balhash=0xc86a07e6629918bdcf6aa69b205edca93353b87238e4362510a6cb8936ccea63
+INFO [12-11|18:12:58.505] Stopping work on payload                 id=0x0455a033224247fd reason=delivery
+INFO [12-11|18:12:58.506] Imported new potential chain segment     number=3 hash=06ae9c..d31576 blocks=1 txs=0 mgas=0.000 elapsed="506.201µs" mgasps=0.000 triediffs=5.44KiB triedirty=0.00B
+INFO [12-11|18:12:58.506] Chain head was updated                   number=3 hash=06ae9c..d31576 root=857236..781c80 elapsed=0s
+INFO [12-11|18:12:59.513] Starting work on payload                 id=0x0488f959a4bf8dc9
+INFO [12-11|18:12:59.523] Updated payload                          id=0x0488f959a4bf8dc9 number=4 hash=164054..90b375 txs=0 withdrawals=0 gas=0 fees=0 root=c41ca5..b157d8 elapsed=1.103ms     balhash=0xad810ab480b25e734e37d4fd846e06abf08d01833e2da2ebf6d8a65da6d72ea6
+INFO [12-11|18:12:59.524] Stopping work on payload                 id=0x0488f959a4bf8dc9 reason=delivery
+INFO [12-11|18:12:59.525] Imported new potential chain segment     number=4 hash=164054..90b375 blocks=1 txs=0 mgas=0.000 elapsed="756.301µs" mgasps=0.000 triediffs=7.55KiB triedirty=0.00B
+INFO [12-11|18:12:59.526] Chain head was updated                   number=4 hash=164054..90b375 root=c41ca5..b157d8 elapsed=0s
+INFO [12-11|18:13:00.532] Starting work on payload                 id=0x046f3cd139713aa9
+INFO [12-11|18:13:00.539] Updated payload                          id=0x046f3cd139713aa9 number=5 hash=0656a3..e5652f txs=0 withdrawals=0 gas=0 fees=0 root=80ba32..823475 elapsed="573.9µs"   balhash=0x1d19b9a11852da7eab954d82856669d7cbaab6d3524a2de6457bee03c8c4f032
+INFO [12-11|18:13:00.539] Stopping work on payload                 id=0x046f3cd139713aa9 reason=delivery
+INFO [12-11|18:13:00.540] Imported new potential chain segment     number=5 hash=0656a3..e5652f blocks=1 txs=0 mgas=0.000 elapsed="512.001µs" mgasps=0.000 triediffs=9.54KiB triedirty=0.00B
+INFO [12-11|18:13:00.540] Chain head was updated                   number=5 hash=0656a3..e5652f root=80ba32..823475 elapsed=0s
+INFO [12-11|18:13:01.180] Submitted transaction                    hash=0x8a67191b5e8557a1db9dee187fa9b52292a7709f2f6db99a0807844e5f048abe from=0xEC7E037bc5a363265d15D76485987184D036f0d2 nonce=0 recipient=0x000000000000000000000000000000000000bEEF value=1,000,000,000,000,000,000
+INFO [12-11|18:13:01.541] Starting work on payload                 id=0x04c5df512bb583a3
+INFO [12-11|18:13:01.548] Updated payload                          id=0x04c5df512bb583a3 number=6 hash=7f5541..6b15a1 txs=1 withdrawals=0 gas=183,600 fees=0.000229528 root=b2fd27..858f8a elapsed="574.3µs"   balhash=0x9af6230c6c7bf96691d8a516988c944ea6695521aa0ce311a6715f623aff76d8
+INFO [12-11|18:13:01.548] Stopping work on payload                 id=0x04c5df512bb583a3 reason=delivery
+INFO [12-11|18:13:01.549] Imported new potential chain segment     number=6 hash=7f5541..6b15a1 blocks=1 txs=1 mgas=0.184 elapsed="920.401µs" mgasps=199.478 triediffs=12.50KiB triedirty=0.00B
+INFO [12-11|18:13:01.552] Chain head was updated                   number=6 hash=7f5541..6b15a1 root=b2fd27..858f8a elapsed=0s
+INFO [12-11|18:13:02.555] Starting work on payload                 id=0x0406e47f4c78db3d
+INFO [12-11|18:13:02.562] Updated payload                          id=0x0406e47f4c78db3d number=7 hash=44c006..98b734 txs=0 withdrawals=0 gas=0       fees=0           root=862439..8f946a elapsed="644.5µs"   balhash=0xe704a0942071e4aba3d97106286b4faaaf50f6d3167eb73db548036c059aea95
+INFO [12-11|18:13:02.562] Stopping work on payload                 id=0x0406e47f4c78db3d reason=delivery
+INFO [12-11|18:13:02.563] Imported new potential chain segment     number=7 hash=44c006..98b734 blocks=1 txs=0 mgas=0.000 elapsed="709.901µs" mgasps=0.000   triediffs=14.77KiB triedirty=0.00B
+INFO [12-11|18:13:02.564] Chain head was updated                   number=7 hash=44c006..98b734 root=862439..8f946a elapsed=0s
+INFO [12-11|18:13:03.567] Starting work on payload                 id=0x04e4f31c0ffb313a
+INFO [12-11|18:13:03.568] Updated payload                          id=0x04e4f31c0ffb313a number=8 hash=57f833..92c231 txs=0 withdrawals=0 gas=0       fees=0           root=5c5205..e314d3 elapsed=0s          balhash=0x36976bfd5e641a3b5e39ac38b1c126b9716f17f668228a0bcb10500021b37aed
+INFO [12-11|18:13:03.569] Stopping work on payload                 id=0x04e4f31c0ffb313a reason=delivery
+INFO [12-11|18:13:03.570] Imported new potential chain segment     number=8 hash=57f833..92c231 blocks=1 txs=0 mgas=0.000 elapsed="504.201µs" mgasps=0.000   triediffs=16.91KiB triedirty=0.00B
+INFO [12-11|18:13:03.570] Chain head was updated                   number=8 hash=57f833..92c231 root=5c5205..e314d3 elapsed=0s
